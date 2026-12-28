@@ -1,0 +1,11 @@
+spring:
+  cloud:
+    nacos:
+      config:
+        namespace: ${config.namespace}
+        #        group: ${config.group}
+        server-addr: ${config.server-addr}
+      discovery:
+        namespace: ${config.namespace}
+        #        group: ${config.group}
+        server-addr: ${discovery.server-addr}

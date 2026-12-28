@@ -1,0 +1,46 @@
+#common ignore
+.idea/
+.svn/
+*.iml
+.settings/
+.classpath
+.project
+/lib/
+/dist/
+/data/
+/logs/
+settings.gradle
+
+#java files ignore
+*.class
+
+
+#maven ignore
+target/
+src/main/webapp/WEB-INF/classes/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+# Exclude maven wrapper
+!/.mvn/wrapper/maven-wrapper.jar
+
+#gradle ignore
+.gradle
+/build/
+gradle-app.setting
+!gradle-wrapper.jar
+.gradletasknamecache
+*.factorypath
+/temp
+/static
+/views
+mqtt_paho/
+.DS_Store
+h2/
+/jbm-framework/jbm-framework-autoconfigure/jbm-framework-autoconfigure-ip2region/data/
+/business-log
